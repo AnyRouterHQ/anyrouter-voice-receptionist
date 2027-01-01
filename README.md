@@ -4,7 +4,7 @@
 
 Answers a phone number, takes table bookings by voice, and sends you a summary of
 every call. [Twilio](https://www.twilio.com/voice) turns speech into text and
-back; [AnyRouter](https://anyrouter.dev) runs the model that understands the
+back; [AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-voice-receptionist) runs the model that understands the
 caller.
 
 ```
