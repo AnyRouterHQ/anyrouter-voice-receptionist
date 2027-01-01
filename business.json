@@ -1,0 +1,13 @@
+{
+  "name": "Sample Bistro",
+  "language": "en-US",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "open": "17:00",
+  "close": "22:00",
+  "closed_days": [],
+  "slot_minutes": 30,
+  "booking_minutes": 90,
+  "seats": 20,
+  "max_party": 8,
+  "notes": "Vegetarian dishes are available. There is no parking."
+}

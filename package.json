@@ -1,0 +1,14 @@
+{
+  "name": "anyrouter-voice-receptionist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Voice receptionist: picks up the phone, books a time and sends a summary",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "chat": "node --env-file-if-exists=.env src/chat.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=22.13" }
+}
